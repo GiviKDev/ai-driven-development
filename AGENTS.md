@@ -12,12 +12,10 @@ to the changed path wins for that subtree.
 
 ## Repository Purpose
 
-This repository is a personal practice system for
-building software with AI as a working partner. It
-contains documents, instruction samples, and plugins.
-It is not a framework, library, or installable
-package, and it is not tied to one AI tool, vendor,
-language, platform, or protocol.
+Engineering Harness documents how teams govern
+repositories, build software and verify changes
+made by people and agents. It includes a read-only
+policy example, sample instructions and plugins.
 
 The highest local authority is
 [docs/practices/002-principles.md](docs/practices/002-principles.md).
@@ -75,6 +73,8 @@ practice" language.
 
 ## Artifact Model
 
+- `harness/` holds the offline policy example and
+  tests. Keep fixtures synthetic and credential-free.
 - `docs/` holds practices and method specifications.
 - `instructions/`, `agents/`, `skills/`, `hooks/`,
   and `prompts/` are sample catalogs.
@@ -135,6 +135,7 @@ commands:
 
 ```bash
 make setup
+make test-harness
 make pre-commit
 make validate-plugin
 make check-links

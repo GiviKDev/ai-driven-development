@@ -1,9 +1,21 @@
 # Contributing
 
-Thank you for your interest in AI-Driven Development.
-This project is a practice system, samples, and a
-plugin — not a code library. Contributions are
-primarily prose, skill definitions, and feedback.
+Engineering Harness includes engineering practices,
+a standalone policy example and agent tools. Use
+synthetic examples with no private identifiers,
+credentials or production data.
+
+## Local checks
+
+Use Node.js 22 or newer for the offline example.
+Run `node --test harness/policy.test.mjs` directly
+or `make test-harness`. When adding a control, test
+both drift and a stricter compliant snapshot.
+
+The repository checks use GNU Make, Bash and
+pre-commit. Run `make setup` to install hooks and
+`make pre-commit` to repeat the checks. Plugin
+validation also requires jq.
 
 ## What we accept
 
@@ -50,10 +62,9 @@ what was wrong and why the change is better.
 
 ### Comparisons and alternatives
 
-Each document in `docs/` lists alternative
-approaches at the end. If you know of an approach
-that should be compared, open an issue or submit a
-PR against the relevant document.
+Show which constraint changes the recommendation.
+Use a small counterexample or a repeatable check
+where possible.
 
 ## What we do not accept
 
@@ -71,7 +82,7 @@ PR against the relevant document.
 2. Create a branch from `main`
 3. Make your changes
 4. Ensure your changes follow the writing rules in
-  [AGENTS.md](AGENTS.md)
+   [AGENTS.md](AGENTS.md)
 5. Submit a PR with a clear description of what
    changed and why
 

@@ -29,3 +29,13 @@ repos:
     hooks:
       - id: markdownlint
         args: [--config, .markdownlint.json]
+
+  - repo: local
+    hooks:
+      - id: test-harness
+        name: Test repository policy
+        language: system
+        entry: make test-harness
+        pass_filenames: false
+        always_run: true
+        stages: [pre-commit]

@@ -5,113 +5,48 @@ project, from idea to evolution. Each document
 describes one problem and the approaches that
 address it.
 
-## Layout
+## Start with one change
 
-- [practices/](practices/) — lifecycle practice
-  documents (numbered 001-017). One problem per
-  document.
-- [methods/](methods/) — detailed specifications
-  for specific quality methods referenced from the
-  practices.
+- [Engineering harness](harness.md) maps an agreed
+  outcome to checks and runtime evidence.
+- [Repository as code](repository-as-code.md)
+  covers shared baselines and upgrades.
+- [Policy example](../harness/README.md) compares
+  a manifest with a host snapshot.
 
 ## How to read this
 
-This is not a sequential book. The numbering in
-`practices/` follows a typical project's order of
-appearance but is not a required path:
-
-- A new project starts near
-  [003-problem-definition.md](practices/003-problem-definition.md)
-  — defining what to build.
-- A project with running code may enter at
-  [009-observability.md](practices/009-observability.md)
-  — seeing what happens at runtime — or
-  [010-quality.md](practices/010-quality.md) —
-  trusting what is delivered.
-- A live product loops through
-  [014-evolution.md](practices/014-evolution.md)
-  back to
-  [003-problem-definition.md](practices/003-problem-definition.md)
-  when something needs to change.
-
-Documents describe problems, not stages. When a
-problem appears in your project, read the document
-that covers it.
+Start with the problem you have. The numbered
+practices follow a typical project lifecycle.
+The methods give detailed verification procedures.
 
 ## Practices
 
-### Foundation
-
-- [001-problem.md](practices/001-problem.md) — the
-  acceleration gap and why this practice system
-  exists.
-- [002-principles.md](practices/002-principles.md)
-  — principles guiding documentation, instructions,
-  and verification.
-
-### Definition
-
-- [003-problem-definition.md](practices/003-problem-definition.md)
-  — capturing intent, scope, non-goals, success.
-
-### Structure
-
-- [004-project-structure.md](practices/004-project-structure.md)
-  — repository layout, naming, organization.
-- [005-documentation.md](practices/005-documentation.md)
-  — knowledge that persists across sessions.
-
-### Construction
-
-- [006-coding-standards.md](practices/006-coding-standards.md)
-  — enforceable conventions.
-- [007-ai-instructions.md](practices/007-ai-instructions.md)
-  — instruction files loaded by AI tools.
-- [008-tools.md](practices/008-tools.md) —
-  formatters, linters, analyzers, build rules.
-
-### Visibility
-
-- [009-observability.md](practices/009-observability.md)
-  — traces, metrics, logs.
-
-### Quality
-
-- [010-quality.md](practices/010-quality.md) —
-  tests, journey verification, trace analysis.
-- [011-automation.md](practices/011-automation.md)
-  — CI, hooks, gates.
-
-### Delivery and operation
-
-- [012-delivery.md](practices/012-delivery.md) —
-  release process, versioning, deployment.
-- [013-operation.md](practices/013-operation.md) —
-  monitoring, incidents, support.
-
-### Evolution
-
-- [014-evolution.md](practices/014-evolution.md) —
-  feedback loops, when to revisit earlier
-  documents.
-
-### Reference
-
-- [015-glossary.md](practices/015-glossary.md)
-- [016-open-problems.md](practices/016-open-problems.md)
-- [017-roadmap.md](practices/017-roadmap.md)
+| Question | Practice |
+| --- | --- |
+| Where can a change go wrong? | [001-problem](practices/001-problem.md) |
+| What should be enforced? | [002-principles](practices/002-principles.md) |
+| What does success mean? | [003-problem-definition](practices/003-problem-definition.md) |
+| Where does each component belong? | [004-project-structure](practices/004-project-structure.md) |
+| What should survive a session? | [005-documentation](practices/005-documentation.md) |
+| Which code conventions matter? | [006-coding-standards](practices/006-coding-standards.md) |
+| How do agents find local guidance? | [007-ai-instructions](practices/007-ai-instructions.md) |
+| What tools enforce the rules? | [008-tools](practices/008-tools.md) |
+| What happens at runtime? | [009-observability](practices/009-observability.md) |
+| What evidence do we trust? | [010-quality](practices/010-quality.md) |
+| Which checks block a merge? | [011-automation](practices/011-automation.md) |
+| How do we promote an artifact? | [012-delivery](practices/012-delivery.md) |
+| How do we operate it? | [013-operation](practices/013-operation.md) |
+| When should the design change? | [014-evolution](practices/014-evolution.md) |
+| Which terms do we use? | [015-glossary](practices/015-glossary.md) |
+| What remains unresolved? | [016-open-problems](practices/016-open-problems.md) |
+| Which experiments come next? | [017-roadmap](practices/017-roadmap.md) |
 
 ## Methods
 
-Detailed specifications for specific quality methods
-referenced from the practices.
-
-- [methods/journey-verification/](methods/journey-verification/)
-  -- walking a system through defined user journeys
-  on the callable surface and evaluating each step
-  against binary criteria.
-- [methods/trace-analyzer/](methods/trace-analyzer/)
-  -- analyzing distributed traces against budgets.
-- [methods/observability-signals/](methods/observability-signals/)
-  -- reference tables for trace, log, and metric
-  findings during development-time verification.
+- [Journey verification](methods/journey-verification/README.md)
+  follows a user flow and evaluates the outcome.
+- [Trace analysis](methods/trace-analyzer/)
+  compares observed operations with budgets.
+- [Observability signals](methods/observability-signals/)
+  lists findings for traces, logs and metrics.

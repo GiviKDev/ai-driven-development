@@ -48,6 +48,14 @@ validate-plugin: ## Validate plugin manifests and skills
 	   echo "$$skill: valid (name=$$name)"; \
 	 done
 
+# --- Engineering harness ---
+
+check-harness: ## Verify the compliant repository snapshot
+	node harness/check.mjs harness/baseline.json harness/repository.json harness/compliant.json
+
+test-harness: ## Test policy resolution, drift and CLI exit codes
+	node --test harness/policy.test.mjs
+
 # --- Help ---
 
 help: ## Show available commands
@@ -55,4 +63,4 @@ help: ## Show available commands
 		| sort \
 		| awk 'BEGIN {FS = ":.*?## "}; {printf "  %-20s %s\n", $$1, $$2}'
 
-.PHONY: setup update-hooks pre-commit check-links validate-plugin help
+.PHONY: setup update-hooks pre-commit check-links validate-plugin check-harness test-harness help
