@@ -1,0 +1,13 @@
+{
+  "repository": "example/search",
+  "branch": "main",
+  "minReviews": 1,
+  "requiredChecks": [
+    "build",
+    "dependencies",
+    "accessibility"
+  ],
+  "protectedEnvironments": [
+    "staging"
+  ]
+}

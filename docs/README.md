@@ -5,12 +5,21 @@ project, from idea to evolution. Each document
 describes one problem and the approaches that
 address it.
 
+## Start with one change
+
+- [Engineering harness](harness.md) maps an agreed
+  outcome to checks and runtime evidence.
+- [Repository as code](repository-as-code.md)
+  covers shared baselines and upgrades.
+- [Policy example](../harness/README.md) compares
+  a manifest with a host snapshot.
+
 ## Layout
 
-- [practices/](practices/) — lifecycle practice
+- [practices/](practices/) - lifecycle practice
   documents (numbered 001-017). One problem per
   document.
-- [methods/](methods/) — detailed specifications
+- [methods/](methods/) - detailed specifications
   for specific quality methods referenced from the
   practices.
 
@@ -22,10 +31,10 @@ appearance but is not a required path:
 
 - A new project starts near
   [003-problem-definition.md](practices/003-problem-definition.md)
-  — defining what to build.
+  - defining what to build.
 - A project with running code may enter at
   [009-observability.md](practices/009-observability.md)
-  — seeing what happens at runtime — or
+  - seeing what happens at runtime - or
   [010-quality.md](practices/010-quality.md) —
   trusting what is delivered.
 - A live product loops through
@@ -42,45 +51,44 @@ that covers it.
 
 ### Foundation
 
-- [001-problem.md](practices/001-problem.md) — the
-  acceleration gap and why this practice system
-  exists.
+- [001-problem.md](practices/001-problem.md) - the
+  gap between a change and evidence it works.
 - [002-principles.md](practices/002-principles.md)
-  — principles guiding documentation, instructions,
+  - principles guiding documentation, instructions,
   and verification.
 
 ### Definition
 
 - [003-problem-definition.md](practices/003-problem-definition.md)
-  — capturing intent, scope, non-goals, success.
+  - capturing intent, scope, non-goals, success.
 
 ### Structure
 
 - [004-project-structure.md](practices/004-project-structure.md)
-  — repository layout, naming, organization.
+  - repository layout, naming, organization.
 - [005-documentation.md](practices/005-documentation.md)
-  — knowledge that persists across sessions.
+  - knowledge that persists across sessions.
 
 ### Construction
 
 - [006-coding-standards.md](practices/006-coding-standards.md)
-  — enforceable conventions.
+  - enforceable conventions.
 - [007-ai-instructions.md](practices/007-ai-instructions.md)
-  — instruction files loaded by AI tools.
+  - instruction files loaded by AI tools.
 - [008-tools.md](practices/008-tools.md) —
   formatters, linters, analyzers, build rules.
 
 ### Visibility
 
 - [009-observability.md](practices/009-observability.md)
-  — traces, metrics, logs.
+  - traces, metrics, logs.
 
 ### Quality
 
 - [010-quality.md](practices/010-quality.md) —
   tests, journey verification, trace analysis.
 - [011-automation.md](practices/011-automation.md)
-  — CI, hooks, gates.
+  - CI, hooks, gates.
 
 ### Delivery and operation
 

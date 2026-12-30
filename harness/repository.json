@@ -1,0 +1,11 @@
+{
+  "repository": "example/search",
+  "baseline": "service@1.0.0",
+  "minReviews": 2,
+  "additionalChecks": [
+    "tenant-isolation"
+  ],
+  "additionalEnvironments": [
+    "staging"
+  ]
+}

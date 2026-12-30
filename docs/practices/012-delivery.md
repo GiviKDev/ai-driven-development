@@ -1,98 +1,53 @@
 # Delivery
 
-How the system reaches users. Versioning, releases,
-deployment.
+A release must answer three questions. What changed?
+Which artifact ran? How can the owner recover?
 
-## The problem
+## Release by component
 
-A working system on the main branch is not a system
-in users' hands. Without a defined delivery
-process:
+Use short-lived branches and reviewed pull requests
+into a protected main branch. In a monorepo, map
+changes to components and their dependents. When
+the impact is unknown, widen validation. A shared
+schema change can affect both the API and a worker.
 
-- Releases happen "when someone has time."
-- The version users have is unclear.
-- Rollback is improvised.
-- Release notes are reconstructed from memory.
-- Different environments run different code.
+Give each deployable its own pipeline, owner and
+version. Use semantic versions for public contracts
+and derive release notes from reviewed changes.
+Coordinate releases only where compatibility
+requires it.
 
-## Approaches
+## Build once and promote
 
-### Semantic versioning
+Build a tested artifact from a known revision.
+Record its digest, component version, dependencies
+and test results in a release manifest. Promote the
+same digest through environments. Bind configuration
+and secrets at deployment. Verify the running digest
+and a critical user journey after rollout.
 
-`MAJOR.MINOR.PATCH`. Breaking changes bump MAJOR.
-New features bump MINOR. Bug fixes bump PATCH. Users
-read the version and know what to expect.
+## Infrastructure as code
 
-For internal tools, calendar versioning (`YYYY.MM.DD`)
-is simpler and equally informative.
+Capture networking, identities, environments,
+runners and observability in versioned modules.
+Import existing resources before taking ownership.
+Inspect a plan for replacements, privilege changes
+and state moves. Protect plan files and remote state.
 
-### Conventional commits
+Require approval for the exact plan and target.
+Replan and review if the input revision or state
+has changed. Serialize writers per state or target.
+A newer commit can supersede a test run. Cancelling
+an active apply can leave partial infrastructure.
 
-Commit messages with structured prefixes (`feat:`,
-`fix:`, `docs:`). Drives automated version bumping
-and changelog generation.
+## Recovery
 
-### Automated release pipeline
+Pause promotion on a failed journey. Prefer the
+last verified digest when storage and contracts
+remain compatible. Use expand-and-contract migrations
+to keep rollback possible. For irreversible changes,
+prepare a tested recovery or forward fix before
+deployment. Inspect actual infrastructure after an
+interruption before planning the next change.
 
-Triggered by merges to main or by tags. Builds,
-tests, packages, publishes, tags. No manual steps.
-
-Tools: semantic-release, release-please, GitHub
-Actions, GitLab CI.
-
-### Changelog
-
-Generated from commit history. Lists what changed
-between versions. Users consult it to decide
-whether to upgrade.
-
-### Environment parity
-
-Staging matches production. The same artifact moves
-through environments. Differences exist only in
-configuration, not in code.
-
-### Reversible deployments
-
-Every deployment can be rolled back. Blue/green,
-canary, feature flags — pick the technique that
-fits the system's risk profile.
-
-### Distribution channels
-
-Where users get the artifact: package registries
-(npm, NuGet, PyPI), container registries, app
-stores, plugin marketplaces. Each has its own
-process and constraints.
-
-### Release cadence
-
-Continuous (every merge ships) vs scheduled
-(weekly, monthly, quarterly). Continuous is
-preferred when feasible. Scheduled is necessary
-when changes require coordination (mobile app
-reviews, customer notification windows).
-
-## When this matters
-
-Once the project has external users. Internal
-tooling can ship informally for longer, but
-discipline pays off as users multiply.
-
-## What comes next
-
-Code is delivered. The system is running. The next
-problem is keeping it running and learning from
-how it behaves. See
-[013-operation.md](013-operation.md).
-
-## Alternative approaches
-
-- **Manual releases**: works for very low cadence.
-  Fragile.
-- **Trunk-based with feature flags**: every commit
-  is shippable; features are gated. Powerful but
-  needs flag infrastructure.
-- **Long-lived release branches**: useful when
-  multiple versions are supported simultaneously.
-  Expensive to maintain.
+Continue with [operation](013-operation.md).

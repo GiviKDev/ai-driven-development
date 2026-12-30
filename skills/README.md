@@ -23,5 +23,8 @@ Use a skill for an on-demand workflow with optional
 supporting files. Use instructions for rules that
 should apply broadly.
 
-Currently empty. Samples will be added as they
-emerge from real projects.
+## Samples
+
+[Review a harness](review-harness/SKILL.md) follows
+one change across local checks, repository policy,
+delivery and runtime evidence.

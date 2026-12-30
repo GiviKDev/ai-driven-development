@@ -1,0 +1,13 @@
+{
+  "name": "service",
+  "version": "1.0.0",
+  "branch": "main",
+  "minReviews": 1,
+  "requiredChecks": [
+    "build",
+    "dependencies"
+  ],
+  "protectedEnvironments": [
+    "production"
+  ]
+}
