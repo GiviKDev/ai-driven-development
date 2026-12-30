@@ -1,3 +1,14 @@
+## [0.3.1](https://github.com/GiviKDev/engineering-harness/compare/v0.3.0...v0.3.1) (2026-12-30)
+
+### Refactoring
+
+* update documentation structure and remove obsolete files ([edb52f2](https://github.com/GiviKDev/engineering-harness/commit/edb52f24f3ac2d9dbf397523ce54ab46d2d790e8))
+
+### Documentation
+
+* introduce Engineering Harness and executable repository policy ([#3](https://github.com/GiviKDev/engineering-harness/issues/3)) ([f6bdaff](https://github.com/GiviKDev/engineering-harness/commit/f6bdaff00bfd29419518e14ef86bfe97090470bd))
+* point the CI badge and plugin metadata at engineering-harness ([#4](https://github.com/GiviKDev/engineering-harness/issues/4)) ([d1b475a](https://github.com/GiviKDev/engineering-harness/commit/d1b475aa01f0865fd3ce0758d97f4af38738d8cc))
+
 ## [0.3.0](https://github.com/GiviKDev/ai-driven-development/compare/v0.2.0...v0.3.0) (2026-06-07)
 
 ### Features
