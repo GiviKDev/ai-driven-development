@@ -19,7 +19,7 @@ produce a structured walk report.
 
 ## Walk procedure
 
-Follow the four phases from the AI-Driven Development
+Follow the four phases from the Engineering Harness
 walk procedure:
 
 ### Phase 1: Pre-walk

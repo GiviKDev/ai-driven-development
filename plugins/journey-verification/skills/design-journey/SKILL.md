@@ -1,6 +1,6 @@
 ---
 name: design-journey
-description: "Design a new journey for a system. Use when asked to create, write, or define a journey, user flow, or verification scenario. Produces a structured journey file following the AI-Driven Development format."
+description: "Design a new journey for a system. Use when asked to create, write, or define a journey, user flow, or verification scenario. Produces a structured journey file following the Engineering Harness format."
 argument-hint: "[description of the user flow to verify]"
 ---
 

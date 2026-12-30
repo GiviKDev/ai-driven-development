@@ -1,6 +1,6 @@
 # Engineering Harness
 
-[![CI](https://github.com/GiviKDev/ai-driven-development/actions/workflows/ci.yml/badge.svg)](https://github.com/GiviKDev/ai-driven-development/actions/workflows/ci.yml)
+[![CI](https://github.com/GiviKDev/engineering-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/GiviKDev/engineering-harness/actions/workflows/ci.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 A build can run on every pull request and still

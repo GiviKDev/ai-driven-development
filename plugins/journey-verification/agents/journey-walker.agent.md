@@ -28,7 +28,7 @@ You verify system quality by:
 
 ## How you work
 
-You follow the AI-Driven Development walk procedure:
+Follow the Engineering Harness walk procedure.
 
 - **Pre-walk**: Verify system state, confirm services
   are running, note starting conditions.
