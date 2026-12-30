@@ -1,8 +1,8 @@
 # Automation
 
 Quality mechanisms only protect the project if they
-run consistently. Automation removes the choice of
-whether to run them.
+run consistently. Run the same check locally
+and on the protected path into production.
 
 ## The problem
 
@@ -43,13 +43,15 @@ Run the full check suite on a clean environment.
 Catches problems hooks missed and verifies that the
 local environment was not lying.
 
-CI is the authoritative answer to "does this work."
-Local checks are convenience.
+Check which jobs actually ran. A passing pipeline
+may have skipped the component that changed.
 
 ### Required status checks
 
-Block merges when checks fail. Without this, CI is
-advisory and gets ignored.
+Require the relevant results on the target branch.
+Test a known failure. Check who can change the
+workflow or bypass its result. See the
+[rollout guide](../repository-as-code.md).
 
 ### Automatic dependency updates
 
@@ -69,7 +71,7 @@ mistakes that come with it.
 
 No direct pushes to main. All changes go through
 PRs with required reviews and required checks.
-Forces every change to pass the same bar.
+Review bypass permissions and inherited rules.
 
 ### Reproducible builds
 

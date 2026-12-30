@@ -19,10 +19,9 @@ built, for whom, and what success looks like. See
 
 ## Instruction File
 
-A markdown file with YAML frontmatter (`applyTo`,
-`description`) that AI tools (Copilot, Claude
-Code) load automatically based on the files in
-context. See [007-ai-instructions.md](007-ai-instructions.md).
+Guidance for a person or agent working in a given
+scope. Discovery and precedence depend on the host.
+See [AI instructions](007-ai-instructions.md).
 
 ## Prompt Engineering
 
@@ -38,13 +37,35 @@ instructions, skills, agents, and plugins are all
 context mechanisms. Good context is scoped narrowly
 enough to stay relevant.
 
+## Engineering Harness
+
+The tools, rules and feedback used to move a change
+from intent through delivery and verification.
+A test harness exercises a specific system within
+that wider process. See [the guide](../harness.md).
+
 ## Harness Engineering
 
-Designing the repeatable environment that exercises
-a system and produces evidence: setup, fixtures,
-callable surface, checks, traces, logs, metrics,
-and cleanup. Harnesses turn AI claims into
-verifiable results. See [010-quality.md](010-quality.md).
+Designing and maintaining those controls. This
+includes checking whether a failing test actually
+blocks a merge and whether runtime evidence covers
+the user outcome.
+
+## Repository as Code
+
+Versioning the intended repository settings and
+comparing them against effective host settings.
+See [the rollout guide](../repository-as-code.md).
+
+## Baseline
+
+The shared minimum that a repository selects by
+version. Local additions can strengthen that floor.
+
+## Drift
+
+A difference between observed and intended state.
+The offline example reports unmet minimums only.
 
 ## Callable Surface
 
@@ -85,7 +106,7 @@ observability.
 A distributed trace (OpenTelemetry or equivalent)
 capturing the internal execution path of an
 operation. In quality verification, traces are
-evidence — not monitoring data.
+evidence that may be incomplete.
 
 ## Span
 
@@ -121,13 +142,10 @@ evolves with the projects it supports.
 
 ## Enforcement Ladder
 
-The progression of rule enforcement strength:
-advisory (doc says "prefer X") < instruction
-(AI loads rule automatically) < linter/build rule
-(violation fails the build) < runtime check
-(system rejects invalid state). Move rules up the
-ladder whenever possible. See
-[002-principles.md](002-principles.md).
+Guidance helps the author. A check detects a
+violation. A gate blocks an action. Verify each
+boundary independently. See the
+[principles](002-principles.md).
 
 ## Budget
 
